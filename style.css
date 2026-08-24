@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap");
+
+:root {
+  --white: hsl(0, 0%, 100%);
+
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+
+  --brown-800: hsl(14, 45%, 36%);
+
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 3rem;
+  --spacing-xl: 4rem;
+}
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(1.1rem, 1.4vw, 1.3rem);
+}
+h1,
+h2:not(.prep-time h2) {
+  font-family: "Young Serif", sans-serif;
+  font-weight: 400;
+}
+li,
+th {
+  font-weight: 400;
+}
+h2 {
+  color: var(--brown-800);
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--stone-100);
+}
+.recipe-page {
+  background-color: var(--white);
+  width: min(100%, 46rem);
+}
+.recipe-img {
+  width: 100%;
+}
+.recipe-intro {
+  display: grid;
+  gap: 1rem;
+  padding-block: var(--spacing-md);
+}
+
+.recipe-intro p {
+  line-height: 1.6;
+}
+.recipe-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--spacing-md);
+  padding-top: 0;
+}
+
+section {
+  padding-block: var(--spacing-md);
+  border-bottom: solid var(--stone-150) 1px;
+}
+section:last-child {
+  border: none;
+}
+.prep-time {
+  background-color: var(--rose-50);
+  width: 100%;
+  border-radius: 15px;
+  line-height: 2;
+  padding-block: 0.5rem;
+}
+.prep-time h2 {
+  padding-inline: var(--spacing-sm);
+  color: var(--rose-800);
+  font-size: 1.3rem;
+}
+.prep-time ul {
+  padding-inline: var(--spacing-lg);
+}
+.ingredients {
+  width: 100%;
+}
+.ingredients ul {
+  padding-block: var(--spacing-sm);
+  line-height: 1.6;
+  padding-left: var(--spacing-sm);
+}
+li {
+  padding-left: var(--spacing-sm);
+}
+
+.instructions ol {
+  display: grid;
+  gap: 0.5rem;
+  line-height: 1.6;
+  padding-block: var(--spacing-sm);
+  padding-left: var(--spacing-sm);
+}
+.nutrition {
+  padding-bottom: 0;
+}
+.nutrition p {
+  padding-block: var(--spacing-sm);
+}
+.nutrition-table {
+  width: 100%;
+}
+.nutrition-table th,
+td {
+  padding-block: var(--spacing-sm);
+  border-bottom: 1px solid var(--stone-150);
+}
+th {
+  text-align: left;
+  padding-left: var(--spacing-md);
+}
+.nutrition-table tr:last-child th,
+.nutrition-table tr:last-child td {
+  border-bottom: none;
+}
+::marker {
+  color: var(--rose-800);
+  font-weight: 900;
+}
+@media (min-width: 48rem) {
+  .page {
+    padding-block: 10rem;
+  }
+  .recipe-page {
+    border-radius: 1rem;
+  }
+
+  .recipe-img {
+    padding: var(--spacing-md);
+    border-radius: 3rem;
+  }
+}
