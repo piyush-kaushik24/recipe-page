@@ -22,7 +22,7 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 ### Links
 
 - Solution URL: [GitHub](https://github.com/piyush-kaushik24/recipe-page)
-- Live Site URL: [Recipe page solution](https://your-live-site-url.com)
+- Live Site URL: [Recipe page solution](https://piyush-kaushik24.github.io/recipe-page/)
 
 ## My process
 
